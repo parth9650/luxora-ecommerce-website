@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Payment | Luxora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">LUXORA</div>
+    <a href="checkout.html" class="login-link">⬅ Back</a>
+</header>
+
+<section class="payment">
+    <h1>Secure Payment</h1>
+
+    <div class="payment-box">
+
+        <div class="payment-methods">
+            <button onclick="showCard()">💳 Card</button>
+            <button onclick="showUPI()">📱 UPI</button>
+            <button onclick="showPayPal()">🅿 PayPal</button>
+        </div>
+
+        <!-- CARD -->
+        <div id="card" class="pay-section">
+            <input type="text" placeholder="Card Number">
+            <input type="text" placeholder="Card Holder Name">
+            <div class="row">
+                <input type="text" placeholder="MM/YY">
+                <input type="text" placeholder="CVV">
+            </div>
+        </div>
+
+        <!-- UPI -->
+        <div id="upi" class="pay-section hidden">
+            <input type="text" placeholder="Enter UPI ID">
+        </div>
+
+        <!-- PAYPAL -->
+        <div id="paypal" class="pay-section hidden">
+            <p>You will be redirected to PayPal</p>
+        </div>
+
+        <button class="pay-now">Pay Now</button>
+    </div>
+</section>
+
+<script>
+function showCard() {
+    card.classList.remove("hidden");
+    upi.classList.add("hidden");
+    paypal.classList.add("hidden");
+}
+function showUPI() {
+    upi.classList.remove("hidden");
+    card.classList.add("hidden");
+    paypal.classList.add("hidden");
+}
+function showPayPal() {
+    paypal.classList.remove("hidden");
+    card.classList.add("hidden");
+    upi.classList.add("hidden");
+}
+
+document.querySelector(".pay-now").onclick = () => {
+    alert("✅ Payment Successful!");
+    localStorage.removeItem("cart");
+    window.location.href = "index.html";
+};
+</script>
+
+</body>
+</html>

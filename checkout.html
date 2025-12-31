@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Luxora</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+    <div class="logo">LUXORA</div>
+    <a href="cart.html" class="login-link">⬅ Back to Cart</a>
+</header>
+
+<!-- ================= CHECKOUT ================= -->
+<section class="checkout">
+    <h1>Order Summary</h1>
+
+    <div id="order-items"></div>
+
+    <h2 id="order-total"></h2>
+
+    <a href="payment.html">
+        <button class="place-order">Proceed to Payment</button>
+    </a>
+</section>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    let total = 0;
+    let container = document.getElementById("order-items");
+
+    if (cart.length === 0) {
+        container.innerHTML = "<p>Your cart is empty.</p>";
+    }
+
+    cart.forEach(item => {
+        total += item.price;
+        container.innerHTML += `
+            <div class="cart-item">
+                <span>${item.name}</span>
+                <span>$${item.price}</span>
+            </div>
+        `;
+    });
+
+    document.getElementById("order-total").innerText = "Total: $" + total;
+</script>
+
+</body>
+</html>
+
+

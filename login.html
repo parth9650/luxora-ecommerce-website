@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Luxora | Login</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body class="auth-body">
+
+<div class="auth-container">
+    <h1>LUXORA</h1>
+    <p class="tagline">Luxury Starts Here</p>
+
+    <!-- LOGIN -->
+    <form id="login-form" class="auth-form">
+        <input type="email" placeholder="Email Address" required>
+        <input type="password" placeholder="Password" required>
+        <button onclick="loginUser(event)">Login</button>
+        <p class="switch">
+            New to Luxora?
+            <span onclick="showSignup()">Create Account</span>
+        </p>
+    </form>
+
+    <!-- SIGNUP -->
+    <form id="signup-form" class="auth-form hidden">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="password" placeholder="Password" required>
+        <button onclick="saveUser(event)">Sign Up</button>
+        <p class="switch">
+            Already a member?
+            <span onclick="showLogin()">Login</span>
+        </p>
+    </form>
+</div>
+
+</body>
+</html>
+

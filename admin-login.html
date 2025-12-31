@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | Luxora</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="auth-body">
+
+<div class="auth-container">
+    <h1>LUXORA</h1>
+    <p class="tagline">Admin Access Only</p>
+
+    <form class="auth-form">
+        <input id="admin-email" type="email" placeholder="Admin Email" required>
+        <input id="admin-password" type="password" placeholder="Password" required>
+
+        <button onclick="adminLogin(event)">Login</button>
+    </form>
+
+    <p style="margin-top:15px;color:#888;font-size:13px;">
+        Authorized personnel only
+    </p>
+</div>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+    function adminLogin(e) {
+        e.preventDefault();
+
+        const email = document.getElementById("admin-email").value;
+        const password = document.getElementById("admin-password").value;
+
+        // ADMIN CREDENTIALS (demo purpose)
+        if (email === "admin@luxora.com" && password === "admin123") {
+            localStorage.setItem("isAdmin", "true");
+            window.location.href = "admin.html";
+        } else {
+            alert("❌ Invalid admin credentials");
+        }
+    }
+</script>
+
+</body>
+</html>
+

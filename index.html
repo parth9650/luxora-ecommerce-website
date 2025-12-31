@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxora | Premium Shopping</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JS -->
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+    <div class="logo">LUXORA</div>
+
+    <!-- SEARCH -->
+    <input type="text" id="search" placeholder="Search luxury products...">
+
+    <div class="nav-right">
+        <!-- LOGIN -->
+        <a href="login.html" class="login-link">Login</a>
+
+        <!-- CART -->
+        <a href="cart.html" class="cart">
+            🛒 <span id="cart-count">0</span>
+        </a>
+    </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+    <h1>Luxury Redefined</h1>
+    <p>Discover premium products crafted for elegance and style</p>
+    <button>Shop Now</button>
+</section>
+
+<!-- ================= PRODUCTS ================= -->
+<section class="products">
+    <h2>Featured Collection</h2>
+
+    <div class="product-grid">
+
+        <!-- PRODUCT 1 -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30" alt="Luxury Watch">
+            <h3>Luxury Watch</h3>
+            <p>$899</p>
+            <button onclick="addToCart('Luxury Watch', 899)">Add to Cart</button>
+        </div>
+
+        <!-- PRODUCT 2 -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a" alt="Designer Bag">
+            <h3>Designer Bag</h3>
+            <p>$1299</p>
+            <button onclick="addToCart('Designer Bag', 1299)">Add to Cart</button>
+        </div>
+
+        <!-- PRODUCT 3 -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff" alt="Premium Shoes">
+            <h3>Premium Shoes</h3>
+            <p>$699</p>
+            <button onclick="addToCart('Premium Shoes', 699)">Add to Cart</button>
+        </div>
+
+        <!-- PRODUCT 4 -->
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd" alt="Luxury Perfume">
+            <h3>Luxury Perfume</h3>
+            <p>$499</p>
+            <button onclick="addToCart('Luxury Perfume', 499)">Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+<section class="newsletter">
+    <h2>Join the Elite Club</h2>
+    <p>Get exclusive offers and luxury updates</p>
+    <input type="email" placeholder="Enter your email">
+    <button>Subscribe</button>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    <p>© 2025 LUXORA — Luxury You Deserve</p>
+</footer>
+
+</body>
+</html>
